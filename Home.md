@@ -6,10 +6,11 @@ This project was conceived as a robust portfolio, demonstrating skills in back-e
 
 ### 🗺️ Quick Navigation
 
-* [**Project Overview**](Home)
+* [**👋 Project Overview**](Home)
 * [**🏛️ System Architecture**](System-Architecture)
 * [**🧰 Technology Stack**](Technology-Stack)
 * [**🔧 Setup and Installation**](Setup-and-Installation)
+* [**📋 Product Backlog & System Requirements**](Product-Backlog-&-System-Requirements#--product-backlog--requisitos-do-sistema)
 * [**📖 User Guide**](User-Guide)
 * [**🔌 API Endpoints**](API-Endpoints#-api-endpoints)
 * [**🤝 How to Contribute**](How-to-Contribute)
@@ -24,10 +25,11 @@ Este projeto foi concebido como um portfólio robusto, demonstrando competência
 
 ### 🗺️ Navegação Rápida
 
-* [**Visão Geral do Projeto**](Home#--boas-vindas-à-wiki-do-gupyfy)
+* [**👋 Visão Geral do Projeto**](Home#--boas-vindas-à-wiki-do-gupyfy)
 * [**🏛️ Arquitetura do Sistema**](System-Architecture#-%EF%B8%8F-arquitetura-do-sistema)
 * [**🧰 Tecnologias Utilizadas**](Technology-Stack#--tecnologias-utilizadas)
 * [**🔧 Configuração e Instalação**](Setup-and-Installation#--configuração-e-instalação)
+* [**📋 Product Backlog & Requisitos do Sistema**](Product-Backlog-&-System-Requirements#--product-backlog--requisitos-do-sistema)
 * [**📖 Guia de Uso**](User-Guide#--guia-de-uso)
 * [**🔌 Endpoints da API**](API-Endpoints#--endpoints-da-api)
 * [**🤝 Como Contribuir**](How-to-Contribute#--como-contribuir)
