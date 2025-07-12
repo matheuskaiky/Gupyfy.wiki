@@ -1,5 +1,4 @@
-# 🤝 How to Contribute
-**(English)**
+# **(en)** 🤝 How to Contribute
 
 If you wish to contribute to the **Gupyfy** project, please follow the guidelines below.
 
@@ -18,8 +17,7 @@ If you wish to contribute to the **Gupyfy** project, please follow the guideline
 
 ***
 
-# 🤝 Como Contribuir
-**(Português)**
+# **(pt)** 🤝 Como Contribuir
 
 Se você deseja contribuir com o projeto **Gupyfy**, siga as diretrizes abaixo.
 
