@@ -25,10 +25,10 @@ Este projeto foi concebido como um portfólio robusto, demonstrando competência
 
 ### 🗺️ Navegação Rápida
 
-* [**Visão Geral do Projeto**](Home)
-* [**🏛️ Arquitetura do Sistema**](System-Architecture)
-* [**🧰 Tecnologias Utilizadas**](Technology-Stack)
-* [**🔧 Configuração e Instalação**](Setup-and-Installation)
-* [**📖 Guia de Uso**](User-Guide)
+* [**Visão Geral do Projeto**](Home#pt--boas-vindas-à-wiki-do-gupyfy)
+* [**🏛️ Arquitetura do Sistema**](System-Architecture#pt-%EF%B8%8F-arquitetura-do-sistema)
+* [**🧰 Tecnologias Utilizadas**](Technology-Stack#pt--tecnologias-utilizadas)
+* [**🔧 Configuração e Instalação**](Setup-and-Installation#pt--configuração-e-instalação)
+* [**📖 Guia de Uso**](User-Guide#pt--guia-de-uso)
 * [**🔌 Endpoints da API**](API-Endpoints#pt--endpoints-da-api)
-* [**🤝 Como Contribuir**](How-to-Contribute)
+* [**🤝 Como Contribuir**](How-to-Contribute#pt--como-contribuir)
