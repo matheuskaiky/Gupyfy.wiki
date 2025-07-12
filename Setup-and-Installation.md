@@ -1,5 +1,4 @@
-# 🔧 Setup and Installation
-**(English)**
+# **(en)** 🔧 Setup and Installation
 
 Follow the steps below to set up and run the **Gupyfy** project in a local environment.
 
@@ -52,9 +51,7 @@ cd gupyfy
 
 -----
 
-# 🔧 Configuração e Instalação
-
-**(Português)**
+# **(pt)** 🔧 Configuração e Instalação
 
 Siga os passos abaixo para configurar e executar o projeto **Gupyfy** em um ambiente local.
 
