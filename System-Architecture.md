@@ -1,5 +1,4 @@
-# 🏛️ System Architecture
-**(English)**
+# **(en)** 🏛️ System Architecture
 
 The architecture of **Gupyfy** was designed to be modular, scalable, and easy to maintain, following the **Layered Architecture** pattern for the back-end and decoupled communication with the front-end via a REST API.
 
@@ -57,9 +56,7 @@ graph TD
 
 -----
 
-# 🏛️ Arquitetura do Sistema
-
-**(Português)**
+# **(pt)** 🏛️ Arquitetura do Sistema
 
 A arquitetura do **Gupyfy** foi projetada para ser modular, escalável e de fácil manutenção, seguindo o padrão **Arquitetura em Camadas** para o back-end e uma comunicação desacoplada com o front-end via API REST.
 
