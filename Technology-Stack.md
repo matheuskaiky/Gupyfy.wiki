@@ -1,5 +1,4 @@
-# 🧰 Technology Stack
-**(English)**
+# **(en)** 🧰 Technology Stack
 
 The **Gupyfy** technology stack was chosen to reflect a modern, robust development environment aligned with current job market demands.
 
@@ -29,8 +28,7 @@ The **Gupyfy** technology stack was chosen to reflect a modern, robust developme
 
 ***
 
-# 🧰 Tecnologias Utilizadas
-**(Português)**
+# **(pt)** 🧰 Tecnologias Utilizadas
 
 A stack de tecnologias do **Gupyfy** foi escolhida para refletir um ambiente de desenvolvimento moderno, robusto e alinhado com as demandas do mercado de trabalho.
 
