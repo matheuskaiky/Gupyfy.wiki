@@ -56,7 +56,7 @@ graph TD
 
 -----
 
-# 🇬🇧 🏛️ Arquitetura do Sistema
+# 🇧🇷 🏛️ Arquitetura do Sistema
 
 A arquitetura do **Gupyfy** foi projetada para ser modular, escalável e de fácil manutenção, seguindo o padrão **Arquitetura em Camadas** para o back-end e uma comunicação desacoplada com o front-end via API REST.
 
