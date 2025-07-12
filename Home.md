@@ -11,7 +11,7 @@ This project was conceived as a robust portfolio, demonstrating skills in back-e
 * [**🧰 Technology Stack**](Technology-Stack)
 * [**🔧 Setup and Installation**](Setup-and-Installation)
 * [**📖 User Guide**](User-Guide)
-* [**🔌 API Endpoints**](API-Endpoints)
+* [**🔌 API Endpoints**](API-Endpoints#-api-endpoints)
 * [**🤝 How to Contribute**](How-to-Contribute)
 
 ***
@@ -30,5 +30,5 @@ Este projeto foi concebido como um portfólio robusto, demonstrando competência
 * [**🧰 Tecnologias Utilizadas**](Technology-Stack)
 * [**🔧 Configuração e Instalação**](Setup-and-Installation)
 * [**📖 Guia de Uso**](User-Guide)
-* [**🔌 Endpoints da API**](API-Endpoints)
+* [**🔌 Endpoints da API**](API-Endpoints#pt--endpoints-da-api)
 * [**🤝 Como Contribuir**](How-to-Contribute)
