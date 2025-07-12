@@ -1,5 +1,4 @@
-# 👋 Welcome to the Gupyfy Wiki
-**(English)**
+# **(en)** 👋 Welcome to the Gupyfy Wiki
 
 **Gupyfy** is an intelligent 🧠 full-stack application designed to automate and optimize the job search process on the Gupy platform. The system not only collects and filters job openings 🔎 but also enriches them with Artificial Intelligence analysis to provide a compatibility score 🎯 and extract relevant data, presenting everything in a clean and user-friendly web interface.
 
@@ -17,7 +16,7 @@ This project was conceived as a robust portfolio, demonstrating skills in back-e
 
 ***
 
-# 👋 Boas-vindas à Wiki do Gupyfy
+# **(pt)** 👋 Boas-vindas à Wiki do Gupyfy
 **(Português)**
 
 O **Gupyfy** é uma aplicação full-stack inteligente 🧠 projetada para automatizar e otimizar a busca por vagas de emprego na plataforma Gupy. O sistema não apenas coleta e filtra as vagas 🔎, mas também as enriquece com análises de Inteligência Artificial para fornecer uma pontuação de compatibilidade 🎯 e extrair dados relevantes, apresentando tudo em uma interface web limpa e amigável.
@@ -27,9 +26,9 @@ Este projeto foi concebido como um portfólio robusto, demonstrando competência
 ### 🗺️ Navegação Rápida
 
 * [**Visão Geral do Projeto**](Home)
-* [**🏛️ Arquitetura do Sistema**](Arquitetura-do-Sistema)
-* [**🧰 Tecnologias Utilizadas**](Tecnologias-Utilizadas)
-* [**🔧 Configuração e Instalação**](Configuração-e-Instalação)
-* [**📖 Guia de Uso**](Guia-de-Uso)
-* [**🔌 Endpoints da API**](Endpoints-da-API)
-* [**🤝 Como Contribuir**](Como-Contribuir)
+* [**🏛️ Arquitetura do Sistema**](System-Architecture)
+* [**🧰 Tecnologias Utilizadas**](Technology-Stack)
+* [**🔧 Configuração e Instalação**](Setup-and-Installation)
+* [**📖 Guia de Uso**](User-Guide)
+* [**🔌 Endpoints da API**](API-Endpoints)
+* [**🤝 Como Contribuir**](How-to-Contribute)
