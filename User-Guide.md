@@ -1,5 +1,4 @@
-# 📖 User Guide
-**(English)**
+# **(en)** 📖 User Guide
 
 ### 🖥️ Web Interface
 After starting **Gupyfy**, access the front-end URL (e.g., `http://localhost:5173`). The main page will display the found job openings in a card format.
@@ -13,8 +12,7 @@ The back-end service will automatically fetch new jobs at predefined intervals (
 
 ***
 
-# 📖 Guia de Uso
-**(Português)**
+# **(pt)** 📖 Guia de Uso
 
 ### 🖥️ Interface Web
 Após iniciar o **Gupyfy**, acesse a URL do front-end (ex: `http://localhost:5173`). A página principal exibirá as vagas encontradas em formato de cards.
