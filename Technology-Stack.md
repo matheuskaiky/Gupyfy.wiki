@@ -24,7 +24,7 @@ The **Gupyfy** technology stack was chosen to reflect a modern, robust developme
 ### 🛠️ Development & DevOps Tools
 * **Dependency Manager:** Apache Maven
 * **Version Control:** Git & GitHub
-* **IDE:** IntelliJ IDEA & VS Code
+* **IDE:** IntelliJ IDEA, WebStorm & VS Code
 
 ***
 
@@ -54,4 +54,4 @@ A stack de tecnologias do **Gupyfy** foi escolhida para refletir um ambiente de 
 ### 🛠️ Ferramentas de Desenvolvimento e DevOps
 * **Gerenciador de Dependências:** Apache Maven
 * **Controle de Versão:** Git & GitHub
-* **IDE:** IntelliJ IDEA & VS Code
+* **IDE:** IntelliJ IDEA, WebStorm & VS Code
