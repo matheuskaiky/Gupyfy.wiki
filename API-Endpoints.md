@@ -1,5 +1,4 @@
-# 🔌 API Endpoints
-**(English)**
+# **(en)** 🔌 API Endpoints
 
 The **Gupyfy** back-end's REST API is the communication channel with the front-end.
 
@@ -24,8 +23,7 @@ The **Gupyfy** back-end's REST API is the communication channel with the front-e
 
 ***
 
-# 🔌 Endpoints da API
-**(Português)**
+# **(pt)** 🔌 Endpoints da API
 
 A API REST do back-end do **Gupyfy** é o canal de comunicação com o front-end.
 
