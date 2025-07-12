@@ -17,7 +17,6 @@ This project was conceived as a robust portfolio, demonstrating skills in back-e
 ***
 
 # **(pt)** 👋 Boas-vindas à Wiki do Gupyfy
-**(Português)**
 
 O **Gupyfy** é uma aplicação full-stack inteligente 🧠 projetada para automatizar e otimizar a busca por vagas de emprego na plataforma Gupy. O sistema não apenas coleta e filtra as vagas 🔎, mas também as enriquece com análises de Inteligência Artificial para fornecer uma pontuação de compatibilidade 🎯 e extrair dados relevantes, apresentando tudo em uma interface web limpa e amigável.
 
