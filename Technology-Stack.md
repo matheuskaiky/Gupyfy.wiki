@@ -5,7 +5,7 @@ The **Gupyfy** technology stack was chosen to reflect a modern, robust developme
 ### ☕ Back-end
 * **Language:** Java 17+
 * **Framework:** Spring Boot 3+
-* **Database:** SQLite
+* **Database:** PostgreSQL (hosted on Supabase)
 * **HTTP Client:** OkHttp
 * **JSON Manipulation:** Jackson
 
@@ -35,7 +35,7 @@ A stack de tecnologias do **Gupyfy** foi escolhida para refletir um ambiente de 
 ### ☕ Back-end
 * **Linguagem:** Java 17+
 * **Framework:** Spring Boot 3+
-* **Banco de Dados:** SQLite
+* **Banco de Dados:** PostgreSQL (hospedado no Supabase)
 * **Cliente HTTP:** OkHttp
 * **Manipulação de JSON:** Jackson
 
