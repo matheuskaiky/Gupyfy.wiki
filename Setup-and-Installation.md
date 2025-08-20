@@ -1,8 +1,5 @@
 # 🇬🇧 🔧 Setup and Installation
 
-# 🔧 Setup and Installation
-**(English)**
-
 Follow the steps below to set up and run the **Gupyfy** project in a local environment.
 
 ### ✅ Prerequisites
